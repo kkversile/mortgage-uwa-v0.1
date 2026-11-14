@@ -6,7 +6,7 @@ import { ActivatedRoute } from '@angular/router';
 import { AuthService } from '../core/auth.service';
 @Component({selector:'app-login',standalone:true,imports:[CommonModule,FormsModule],template:`
 <div class="login-page"><div class="login-card">
-  <div class="brand-mark">MU</div><h1>Mortgage UWA</h1><p class="subtle">Underwriting Assistant · Portfolio Environment</p>
+  <img class="brand-mark" src="mortgage-uwa-mark.png" alt=""><h1>Mortgage UWA</h1><p class="subtle">Underwriting Assistant · Portfolio Environment</p>
   <div class="demo-banner">Synthetic data only · Not for real lending decisions</div>
   <div class="portal-switch"><button type="button" [class.active]="portal==='consumer'" (click)="selectPortal('consumer')">Borrower / Consumer</button><button type="button" [class.active]="portal==='operations'" (click)="selectPortal('operations')">Lending Operations</button><button type="button" [class.active]="portal==='admin'" (click)="selectPortal('admin')">Tenant Administration</button></div>
   <label>Email</label><input [(ngModel)]="email" type="email">
