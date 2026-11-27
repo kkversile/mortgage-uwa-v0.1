@@ -4,6 +4,8 @@ V0.2 evolves the existing V0.1 Angular/NestJS portfolio demo into a multi-tenant
 
 > Portfolio/demo software only. Applicant data, credit data, documents, providers, and underwriting thresholds are synthetic. Do not use this software for real lending decisions.
 
+See [DHISOFT’s enterprise workflow software services](https://dhisoft.in/services/enterprise-workflows) for more on building role-based applications with approvals, audit history, and operational handoffs.
+
 ## V0.2 at a glance
 
 - Tenants: Demo Community Bank (`DCB`) and First National Mortgage (`FNM`)
